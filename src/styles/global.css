@@ -1,0 +1,340 @@
+/* Reset & Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.65;
+  color: var(--slate-900);
+  background-color: var(--navy-900);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-family: var(--font-display);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Focus indicators */
+:focus-visible {
+  outline: 2.5px solid var(--teal-400);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.section-light :focus-visible,
+.section-subtle :focus-visible {
+  outline-color: var(--blue-600);
+}
+
+/* Visually hidden utility (accessible to screen readers) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  inset-block-start: 0.75rem;
+  inset-inline-start: 0.75rem;
+  z-index: 200;
+  padding: 0.65rem 1.1rem;
+  background: var(--teal-400);
+  color: var(--navy-950);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Container & Surfaces */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(1.15rem, 3.5vw, 2rem);
+}
+
+.section {
+  position: relative;
+  padding-block: var(--section-py);
+  scroll-margin-top: var(--header-height);
+}
+
+.section:focus {
+  outline: none;
+}
+
+.section-dark {
+  background-color: var(--navy-900);
+  color: #f8fafc;
+}
+
+.section-light {
+  background-color: var(--white);
+  color: var(--slate-900);
+}
+
+.section-subtle {
+  background-color: var(--slate-50);
+  color: var(--slate-900);
+  border-block: 1px solid var(--slate-100);
+}
+
+/* Subtle analytical grid pattern utility */
+.grid-bg-dark {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Section Heading */
+.section-heading {
+  max-width: 680px;
+  margin-block-end: clamp(2.25rem, 4vw, 3.25rem);
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-block-end: 0.8rem;
+}
+
+.section-eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 22px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+.section-light .section-eyebrow,
+.section-subtle .section-eyebrow {
+  color: var(--teal-700);
+}
+
+.section-dark .section-eyebrow {
+  color: var(--teal-400);
+}
+
+.section-title {
+  font-size: var(--text-3xl);
+  font-weight: 800;
+  margin-block-end: 0.85rem;
+}
+
+.section-light .section-title,
+.section-subtle .section-title {
+  color: var(--slate-900);
+}
+
+.section-dark .section-title {
+  color: #f8fafc;
+}
+
+.section-subtitle {
+  font-size: var(--text-lg);
+  line-height: 1.6;
+}
+
+.section-light .section-subtitle,
+.section-subtle .section-subtitle {
+  color: var(--slate-600);
+}
+
+.section-dark .section-subtitle {
+  color: #cbd5e1;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 46px;
+  padding: 0.72rem 1.35rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition:
+    background-color var(--t-fast) var(--ease-out),
+    color var(--t-fast) var(--ease-out),
+    border-color var(--t-fast) var(--ease-out),
+    transform var(--t-fast) var(--ease-out),
+    box-shadow var(--t-fast) var(--ease-out);
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background: var(--teal-400);
+  color: var(--navy-950);
+  box-shadow: 0 8px 24px -10px rgba(45, 212, 191, 0.55);
+}
+
+.btn-primary:hover {
+  background: var(--teal-300);
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px -10px rgba(45, 212, 191, 0.65);
+}
+
+.btn-secondary-dark {
+  background: rgba(255, 255, 255, 0.05);
+  color: #f8fafc;
+  border-color: rgba(148, 163, 184, 0.3);
+}
+
+.btn-secondary-dark:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--teal-400);
+  color: var(--teal-300);
+  transform: translateY(-1px);
+}
+
+.btn-outline-light {
+  background: var(--white);
+  color: var(--slate-900);
+  border-color: var(--slate-200);
+}
+
+.btn-outline-light:hover {
+  border-color: var(--teal-600);
+  color: var(--teal-700);
+}
+
+/* Tabular numbers for precision */
+.mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Scroll Reveal (Compositor-only, reduced-motion safe, progressive enhancement) */
+.reveal {
+  opacity: 1;
+  translate: 0 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @keyframes section-reveal {
+      from {
+        opacity: 0;
+        translate: 0 22px;
+      }
+      to {
+        opacity: 1;
+        translate: 0 0;
+      }
+    }
+
+    .reveal-scroll {
+      animation: section-reveal auto linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 65%;
+    }
+  }
+
+  /* Fallback reveal controlled by IntersectionObserver */
+  .reveal-js-ready {
+    opacity: 0;
+    translate: 0 18px;
+    transition:
+      opacity 560ms var(--ease-out),
+      translate 560ms var(--ease-out);
+  }
+
+  .reveal-js-ready.is-visible {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* High contrast / forced colors */
+@media (forced-colors: active) {
+  .btn,
+  .card,
+  .skill-card,
+  .project-card,
+  .cert-card {
+    border: 1px solid CanvasText;
+  }
+}

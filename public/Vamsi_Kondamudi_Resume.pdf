@@ -1,0 +1,109 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3510 >>
+stream
+0.039 0.086 0.157 rg
+0 778 612 14 re f
+0.051 0.580 0.533 rg
+0 774 612 4 re f
+0.957 0.969 0.984 rg
+54 652 504 22 re f
+0.051 0.580 0.533 RG 0.8 w
+54 652 504 22 re S
+0.83 0.87 0.92 RG 0.8 w
+54 620 m 558 620 l S
+54 551 m 558 551 l S
+54 483 m 558 483 l S
+54 394 m 558 394 l S
+54 194 m 558 194 l S
+0.039 0.086 0.157 rg
+BT /F2 22 Tf 1 0 0 1 54 742 Tm (VAMSI KONDAMUDI) Tj ET
+0.051 0.580 0.533 rg
+BT /F2 12 Tf 1 0 0 1 54 720 Tm (Aspiring Data Analyst) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 702 Tm (Vijayawada, Andhra Pradesh  |  vamsikondamudi7@gmail.com  |  8247341694) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 688 Tm (LinkedIn: https://linkedin.com/in/vamsi-kondamudi-60a870266) Tj ET
+0.051 0.580 0.533 rg
+BT /F2 8.5 Tf 1 0 0 1 64 660 Tm (PLACEHOLDER RESUME - Replace public/Vamsi_Kondamudi_Resume.pdf with your final PDF.) Tj ET
+0.039 0.086 0.157 rg
+BT /F2 11 Tf 1 0 0 1 54 626 Tm (EDUCATION) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 10.5 Tf 1 0 0 1 54 606 Tm (B.Tech Data Science \(2022 - 2026\)  |  CGPA: 7.5 / 10) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 591 Tm (Vikas College of Engineering and Technology, Vijayawada) Tj ET
+0.039 0.086 0.157 rg
+BT /F2 11 Tf 1 0 0 1 54 557 Tm (TECHNICAL SKILLS) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 538 Tm (Python, SQL, Tableau, Excel, Pandas, NumPy, Matplotlib,) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 523 Tm (Data Cleaning, Exploratory Data Analysis \(EDA\), Data Visualization, Jupyter Notebook) Tj ET
+0.039 0.086 0.157 rg
+BT /F2 11 Tf 1 0 0 1 54 489 Tm (INTERNSHIPS) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.8 Tf 1 0 0 1 54 470 Tm (- Data Analytics with Tableau  -  SmartInternz \(APSCHE\)) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.8 Tf 1 0 0 1 54 453 Tm (- Data Analysis Using Python  -  APSSDC / Edunet Foundation) Tj ET
+0.35 0.42 0.50 rg
+BT /F1 9.5 Tf 1 0 0 1 54 436 Tm (- Software Engineer Intern  -  SHNOOR International LLC) Tj ET
+0.039 0.086 0.157 rg
+BT /F2 11 Tf 1 0 0 1 54 400 Tm (PROJECTS) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 10.5 Tf 1 0 0 1 54 380 Tm (1. Toycraft Manufacturing Dashboard \(Tableau\)) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 364 Tm (   - Created interactive Tableau dashboards.) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 350 Tm (   - Visualized sales and production metrics.) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 336 Tm (   - Used calculated fields, filters and parameters.) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 322 Tm (   - Focused on business insights and data-driven decision-making.) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 10.5 Tf 1 0 0 1 54 294 Tm (2. HR Attrition Analysis \(Python, Pandas, NumPy, Matplotlib\)) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 278 Tm (   - Analyzed HR Attrition data using Python.) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 264 Tm (   - Used Pandas, NumPy and Matplotlib.) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 250 Tm (   - Performed data cleaning, transformation and EDA.) Tj ET
+0.24 0.31 0.40 rg
+BT /F1 9.5 Tf 1 0 0 1 54 236 Tm (   - Identified trends and presented insights through visualizations and summary reports.) Tj ET
+0.039 0.086 0.157 rg
+BT /F2 11 Tf 1 0 0 1 54 200 Tm (CERTIFICATIONS) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.8 Tf 1 0 0 1 54 180 Tm (- Data Analytics with Tableau  -  SmartInternz \(APSCHE\)) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.8 Tf 1 0 0 1 54 163 Tm (- Data Analysis using Python, AI/ML  -  APSSDC / Edunet Foundation) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.8 Tf 1 0 0 1 54 146 Tm (- Getting Started with Data  -  IBM) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3957
+%%EOF
